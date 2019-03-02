@@ -15,3 +15,6 @@ Simple steps to getting roadie-vuejs up and running:
 * Ensure you have roadie-dotnetcore running and connecting to your database.
 * Connect via web browser and Register, first user setup becomes administrator for the instance.
 
+Good reference links:
+* [Deploying a Node.js app on a Linux/Unix production server](https://www.phusionpassenger.com/library/walkthroughs/deploy/nodejs/ownserver/nginx/oss/el7/deploy_app.html)
+* [How to create a VueJS PWA on a high performance, secure NGINX infrastructure](https://medium.freecodecamp.org/vuejs-pwa-on-nginx-22360ee7a7bf)
