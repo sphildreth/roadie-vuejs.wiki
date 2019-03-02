@@ -12,4 +12,6 @@ Simple steps to getting roadie-vuejs up and running:
 ** npm install 
 ** npm run build
 * Copy "dist" folder to the web server.
+* Ensure you have roadie-dotnetcore running and connecting to your database.
+* Connect via web browser and Register, first user setup becomes administrator for the instance.
 
