@@ -5,8 +5,8 @@ roadie-vuejs is a web application to run against the [roadie-dotnetcore](https:/
 Simple steps to getting roadie-vuejs up and running:
 * Clone this repository.
 * Modify .env.production file
-* * VUE_APP_ROADIE_API_URLis the URL to your [roadie-dotnetcore](https://github.com/sphildreth/roadie-dotnetcore) instance (see [here](https://github.com/sphildreth/roadie-dotnetcore/wiki) for setup directions).
-* * VUE_APP_ROADIE_APP_NAME is the name of your Roadie instance.
+* * VUE_APP_API_URL is the URL to your [roadie-dotnetcore](https://github.com/sphildreth/roadie-dotnetcore) instance (see [here](https://github.com/sphildreth/roadie-dotnetcore/wiki) for setup directions).
+* * VUE_APP_APP_NAME is the name of your Roadie instance.
 * Run npm install and build
 * * npm install 
 * * npm run build
